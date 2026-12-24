@@ -1,77 +1,36 @@
-<h1 align="center">👋Hello World!, I'm Thiago, a Brazilian Full Stack Developer</h1>
+# Thiago Almeida
 
-###
+**Backend Software Developer** · Java & Spring Boot · C# / .NET · PostgreSQL · Docker
 
-<h6 align="center">I'm currently studying Cross-Platform Software Development at Fatec Praia Grande.</h6>
+Software Engineering student (Cross-Platform Software Development at FATEC Praia Grande, graduating 07/2027) with hands-on backend internship experience building REST APIs, Clean Architecture services, automated tests, and spatial/relational data pipelines. Currently deepening my focus on **Java / Spring Boot** and **Applied AI** for backend systems.
 
-###
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thialms/)
+[![Email](https://img.shields.io/badge/Email-alms.thiago%40gmail.com-1F2937?style=flat-square&logo=gmail&logoColor=white)](mailto:alms.thiago@gmail.com)
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="60" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="60" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="60" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="60" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="60" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="60" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original-wordmark.svg" height="60" alt="threejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="60" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="60" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="60" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="60" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="60" alt="laravel logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="60" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="60" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="60" alt="mysql logo"  />
-</div>
+---
 
-###
+### Core Stack
 
-<div align="center">
-  <a href="https://www.instagram.com/thi.alms/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/thialms/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="mailto:alms.thiago@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
-  </a>
-</div>
+- **Backend:** Java (17/21), Spring Boot 3, Spring Security (JWT), Spring Data JPA, Hibernate, Maven, Flyway, C#, .NET, Python (FastAPI)
+- **Databases & GIS:** PostgreSQL, PostGIS, MySQL, MongoDB, GeoServer, NetTopologySuite
+- **Testing & DevOps:** JUnit, xUnit, Moq, Docker, Docker Compose, Git, GitHub Actions (CI/CD), Microsoft Azure, Swagger / OpenAPI
+- **Architecture & Practices:** REST APIs, Clean Architecture, SOLID, Scrum, Kanban
+- **Frontend & Mobile (supporting):** TypeScript, React, React Native, Kotlin (Android / Retrofit)
 
-###
+---
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thialms&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=thialms&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
+### Highlighted Work
 
-###
+- **[ReviuAPI](https://github.com/thialms/ReviuAPI)** — Spaced-repetition platform backend built with **Java 17, Spring Boot 3, Spring Security (JWT), PostgreSQL, Flyway, Docker, Azure Blob Storage, and Gemini AI** (automated PDF-to-flashcard generation with exponential backoff).
+- **[reviu-ml-api](https://github.com/thialms/reviu-ml-api)** — Companion **Python / FastAPI** Machine Learning microservice deployed on **Azure** via **GitHub Actions CI/CD** for review-interval prediction (with automatic SM-2 fallback in `ReviuAPI`).
+- **[API-Flixy](https://github.com/thialms/API-Flixy)** — Layered **Java 21 / Spring Boot 3** REST API with JWT authentication, PostgreSQL 16, Flyway migrations, Jakarta Validation, and OpenAPI/Swagger documentation.
+- **[DeOlhoNoLixo_Mobile](https://github.com/thialms/DeOlhoNoLixo_Mobile)** — Native **Kotlin (Android)** client integrated with REST APIs for real-time urban waste-collection tracking. **2nd place at PG Challenge – PGTech 2026**.
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=thialms&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-  <img src="https://github-profile-trophy.vercel.app?username=thialms&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
-</div>
+---
 
-###
+### Experience
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thialms/thialms/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thialms/thialms/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/thialms/thialms/output/pacman-contribution-graph.svg">
-</picture>
-
-###
+- **Backend Developer Intern — Prefeitura de Praia Grande** *(Feb 2026 – Jul 2026)*
+  - Built C# / .NET REST APIs using Clean Architecture integrated with PostGIS and GeoServer.
+  - Engineered a generic Reflection-based mapping layer covering **60+ relational/spatial tables**, eliminating repetitive data-access boilerplate.
+  - Authored unit and integration test suites with **xUnit** and **Moq**.
